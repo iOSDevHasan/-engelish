@@ -1,5 +1,9 @@
 # Çengelish — Senin yapacakların
 
+> **23 Kasım 2026:** Sürüm 1.0 (build 2) + 6 uygulama içi ürün App Review'a gönderildi (Waiting for Review).
+> Onaylanınca otomatik yayınlanır. Çin anakarası satıştan çıkarıldı; İçerik Hakları, yaş derecelendirmesi
+> ve App Privacy (Crashlytics) tamamlandı.
+
 Kod, Crashlytics, GitHub Pages ve App Store Connect'in neredeyse tamamı hazır. Aşağıda yalnızca senin
 hesabınla ya da yasal beyanınla yapılması gereken birkaç adım kaldı.
 
